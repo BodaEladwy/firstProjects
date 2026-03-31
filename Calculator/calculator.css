@@ -1,0 +1,72 @@
+
+body{
+    background-color: black;
+}
+h1{
+    color: rgb(220, 84, 0);
+    text-align: center;
+}
+.Operator{
+    color: rgb(58, 226, 89);
+}
+button{
+    background-color: black;
+    color: rgb(162, 71, 6);
+    border-radius: 20px ;
+    display: inline;
+    padding: 15px;
+    margin: 5px 20px 5px 20px;
+    width: calc(100% /5) ;
+    font-size:larger;
+
+}
+
+
+button:hover{
+
+   font-weight:900;
+   opacity: 0.9;
+   font-size: 16px;
+
+}
+.result{
+    color: aliceblue;
+    height: 100px;
+    width: 100%;
+    font-size: x-large;
+}
+#mode{
+    border-radius: 2cm;
+    color: aliceblue;
+    background-color: black;
+
+}
+
+body.light-mode {
+  
+  background:rgb(220, 27, 220);
+ 
+}
+body.light-mode .Operator {
+  color:black;
+  background-color: orange;
+}
+body.light-mode .result {
+  color:rgb(0, 0, 0);
+     background:rgb(220, 27, 220);
+       font-size: x-large;
+
+}
+.light-mode button {
+    background-color:rgb(0, 0, 127);
+    color: rgb(255, 255, 255);
+
+
+}
+
+  .light-mode h1 {
+    color: black;
+  }
+/* .changerr{
+  background-color: blue;
+} */
