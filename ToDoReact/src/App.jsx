@@ -61,7 +61,7 @@ return(
 
 <TaskInput inputValue ={inputValue} setInputValue={setInputValue}  addTask ={addTask} errorMsg ={errorMsg} ></TaskInput>
  
-<p className="time">Done on 26.9.2025 by me<br />{time} </p>
+<p className="time">Done on 26.9.2025 <br />{time} </p>
 
   <TaskList tasks={tasks}  deleteTask={deleteTask} doneTask={doneTask} >   </TaskList>
 
