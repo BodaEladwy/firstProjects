@@ -8,7 +8,7 @@ function App(){
 const [theme , setTheme]=useState("default");
 const [errorMsg , setError]=useState("");
 const [inputValue, setInputValue] = useState("");
-const [tasks, setTasks] = useState([]);
+const [tasks, setTasks] = useState(JSON.parse(localStorage.getItem("tasks")) ||[]);
 const [time , setTime]=useState("")
 function addTask(){
  if (inputValue.trim() === ""){  setError("Task Is Empty ,Please Enter Your Task !")
@@ -27,12 +27,17 @@ function deleteTask(id) {
   setTasks(tasks.filter((task) => task.id !== id))
 }
 
+
 function doneTask(id){
   setTasks(tasks.map((task) => task.id === id ?{ ...task , done: !task.done } : {...task}))
 
 }
+useEffect(()=>{
+localStorage.setItem("tasks",JSON.stringify(tasks))
+},[tasks])
 useEffect(() => {
 
+  
    document.body.className = "default"
 
   const interval = setInterval(() => {

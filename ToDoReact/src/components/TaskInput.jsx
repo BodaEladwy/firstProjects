@@ -12,6 +12,7 @@ className="tasks"
 placeholder="put in here your tasks"
   type="text"
   value={inputValue}
+  onKeyDown={(a)=> a.key==="Enter" ? addTask() : null}
   onChange={(e) => setInputValue(e.target.value)}
 />
 <button
